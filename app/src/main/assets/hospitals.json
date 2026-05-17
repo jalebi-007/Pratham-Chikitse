@@ -1,0 +1,6 @@
+[
+  {"name": "Government Primary Health Centre", "type": "Primary healthcare center", "distance": "1.2 km", "phone": "108"},
+  {"name": "Taluk General Hospital", "type": "Emergency hospital", "distance": "4.8 km", "phone": "104"},
+  {"name": "Community Clinic", "type": "Clinic", "distance": "2.6 km", "phone": "08012345678"},
+  {"name": "Ambulance Support", "type": "Emergency ambulance contact", "distance": "Available nearby", "phone": "108"}
+]

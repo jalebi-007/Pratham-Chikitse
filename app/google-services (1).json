@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "106640017133",
+    "project_id": "prathamchikitse-5d7b1",
+    "storage_bucket": "prathamchikitse-5d7b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106640017133:android:bc90cced3ffb9948512ee4",
+        "android_client_info": {
+          "package_name": "com.example.prathamchikitse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlNkzrrQb37E1G8XTwsy4AaTejADZDOB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
